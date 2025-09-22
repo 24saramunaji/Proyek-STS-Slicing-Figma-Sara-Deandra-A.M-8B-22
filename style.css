@@ -1,0 +1,330 @@
+.desktop {
+  background-color: #a5dbf6a6;
+  width: 100%;
+  min-width: 1440px;
+  min-height: 1024px;
+  position: relative;
+}
+
+.desktop .temukan-teman {
+  position: absolute;
+  top: 373px;
+  left: 108px;
+  width: 720px;
+  font-family: "Inter-ExtraBold", Helvetica;
+  font-weight: 800;
+  color: #000000;
+  font-size: 64px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .rectangle {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1440px;
+  height: 168px;
+  background-color: #ffffff;
+}
+
+.desktop .text-wrapper {
+  position: absolute;
+  top: 11px;
+  left: 25px;
+  width: 185px;
+  font-family: "Inter-ExtraBold", Helvetica;
+  font-weight: 800;
+  color: #000000;
+  font-size: 36px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .div {
+  position: absolute;
+  top: 66px;
+  left: 256px;
+  width: 186px;
+  font-family: "Inter-ExtraBold", Helvetica;
+  font-weight: 800;
+  color: #000000;
+  font-size: 36px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-2 {
+  position: absolute;
+  top: 64px;
+  left: 468px;
+  font-family: "Inter-ExtraBold", Helvetica;
+  font-weight: 800;
+  color: #000000;
+  font-size: 40px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .temukan-guru-teman {
+  position: absolute;
+  top: 46px;
+  left: 656px;
+  width: 280px;
+  font-family: "Inter-ExtraBold", Helvetica;
+  font-weight: 800;
+  color: #000000;
+  font-size: 32px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-3 {
+  position: absolute;
+  top: 53px;
+  left: 1002px;
+  font-family: "Inter-ExtraBold", Helvetica;
+  font-weight: 800;
+  color: #000000;
+  font-size: 36px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-4 {
+  position: absolute;
+  top: 53px;
+  left: 1181px;
+  font-family: "Inter-ExtraBold", Helvetica;
+  font-weight: 800;
+  color: #000000;
+  font-size: 36px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .img {
+  position: absolute;
+  top: 354px;
+  left: 900px;
+  width: 489px;
+  height: 425px;
+  object-fit: cover;
+}
+
+.desktop .rectangle-2 {
+  position: absolute;
+  top: 779px;
+  left: 108px;
+  width: 264px;
+  height: 87px;
+  background-color: #ffffff;
+}
+
+.desktop .text-wrapper-5 {
+  left: 124px;
+  position: absolute;
+  top: 803px;
+  font-family: "Inter-ExtraBold", Helvetica;
+  font-weight: 800;
+  color: #356879;
+  font-size: 32px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .rectangle-3 {
+  position: absolute;
+  top: 779px;
+  left: 406px;
+  width: 272px;
+  height: 87px;
+  background-color: #ffffff;
+}
+
+.desktop .text-wrapper-6 {
+  left: 415px;
+  position: absolute;
+  top: 803px;
+  font-family: "Inter-ExtraBold", Helvetica;
+  font-weight: 800;
+  color: #356879;
+  font-size: 32px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop {
+  background-color: #a5dbf6a6;
+  width: 100%;
+  min-width: 1440px;
+  min-height: 1024px;
+  position: relative;
+}
+
+.desktop .rectangle {
+  top: 0;
+  left: 0;
+  width: 1440px;
+  height: 180px;
+  position: absolute;
+  background-color: #ffffff;
+}
+
+.desktop .text-wrapper {
+  position: absolute;
+  top: 61px;
+  left: 183px;
+  font-family: "Inter-ExtraBold", Helvetica;
+  font-weight: 800;
+  color: #000000;
+  font-size: 48px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .div {
+  top: 296px;
+  left: 912px;
+  width: 401px;
+  height: 119px;
+  border-radius: 50px;
+  box-shadow: 0px 4px 4px #00000040;
+  position: absolute;
+  background-color: #ffffff;
+}
+
+.desktop .rectangle-2 {
+  top: 531px;
+  left: 141px;
+  width: 401px;
+  height: 119px;
+  border-radius: 50px;
+  box-shadow: 0px 4px 4px #00000040;
+  position: absolute;
+  background-color: #ffffff;
+}
+
+.desktop .rectangle-3 {
+  top: 296px;
+  left: 141px;
+  width: 401px;
+  height: 119px;
+  border-radius: 50px;
+  box-shadow: 0px 4px 4px #00000040;
+  position: absolute;
+  background-color: #ffffff;
+}
+
+.desktop .rectangle-4 {
+  top: 531px;
+  left: 912px;
+  width: 401px;
+  height: 119px;
+  border-radius: 50px;
+  box-shadow: 0px 4px 4px #00000040;
+  position: absolute;
+  background-color: #ffffff;
+}
+
+.desktop .rectangle-5 {
+  top: 766px;
+  left: 141px;
+  width: 401px;
+  height: 119px;
+  border-radius: 50px;
+  box-shadow: 0px 4px 4px #00000040;
+  position: absolute;
+  background-color: #ffffff;
+}
+
+.desktop .rectangle-6 {
+  top: 766px;
+  left: 912px;
+  width: 401px;
+  height: 119px;
+  border-radius: 50px;
+  box-shadow: 0px 4px 4px #00000040;
+  position: absolute;
+  background-color: #ffffff;
+}
+
+.desktop .text-wrapper-2 {
+  position: absolute;
+  top: 351px;
+  left: 281px;
+  width: 199px;
+  font-family: "Inter-ExtraBold", Helvetica;
+  font-weight: 800;
+  color: #356879;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-3 {
+  position: absolute;
+  top: 586px;
+  left: 262px;
+  width: 199px;
+  font-family: "Inter-ExtraBold", Helvetica;
+  font-weight: 800;
+  color: #356879;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-4 {
+  position: absolute;
+  top: 814px;
+  left: 262px;
+  font-family: "Inter-ExtraBold", Helvetica;
+  font-weight: 800;
+  color: #356879;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .text-wrapper-5 {
+  position: absolute;
+  top: 337px;
+  left: 1113px;
+  width: 118px;
+  font-family: "Inter-ExtraBold", Helvetica;
+  font-weight: 800;
+  color: #356879;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .text-wrapper-6 {
+  position: absolute;
+  top: 591px;
+  left: 1113px;
+  font-family: "Inter-ExtraBold", Helvetica;
+  font-weight: 800;
+  color: #356879;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .text-wrapper-7 {
+  position: absolute;
+  top: 809px;
+  left: 1055px;
+  width: 139px;
+  font-family: "Inter-ExtraBold", Helvetica;
+  font-weight: 800;
+  color: #356879;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+}
